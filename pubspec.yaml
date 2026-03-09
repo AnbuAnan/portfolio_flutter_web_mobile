@@ -1,0 +1,68 @@
+name: flutter_portfolio
+description: A Flutter portfolio application for web and mobile.
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5 # Helps compare states easily
+  go_router: ^14.2.1
+  flutter_screenutil: ^5.9.3
+  dio: ^5.7.0
+  connectivity_plus: ^6.0.5
+
+  shared_preferences: ^2.3.2
+
+  logger: ^2.5.0
+
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.0.10+1
+
+  url_launcher: ^6.3.0
+
+  # Animation packages
+  animated_text_kit: ^4.2.2 # Typing animation
+  flutter_staggered_animations: ^1.1.1 # Staggered grid animations
+  visibility_detector: ^0.4.0+2 # Detect when widgets are visible
+
+  # 3D packages (pure Flutter implementations - no external 3D libs needed)
+  vector_math: ^2.1.4 # For 3D math utilities
+
+  # ---------------------------
+  # FIREBASE (OPTIONAL – ENABLE WHEN NEEDED)
+  # ---------------------------
+  # firebase_core: ^3.6.0
+  # firebase_auth: ^5.3.1
+  # firebase_messaging: ^15.1.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/icons/
+    - assets/projects/
+    - assets/models/
+    - assets/textures/
+
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Bold.ttf
